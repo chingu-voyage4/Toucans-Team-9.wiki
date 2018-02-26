@@ -28,7 +28,7 @@ we will use this:
 `<div class="box_green">` not `<div class="box_green_left_down_go_and_again>"`;
 * write comments before big sections, and name it with your name if you are the one who did it:
 `<!--SECTION NAME, made by NAME-->`;
-* Small sections wrote just the name of it <!--section name-->;
+* Small sections wrote just the name of it `<!--section name-->`;
 
 **CSS:**
 * NEVER, EVER use id tags, for styling in CSS, for that use only class tags; 
